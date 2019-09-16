@@ -12,3 +12,13 @@ To be able to run the application, you essentially need three items up and runni
 2. [Leiningen](https://leiningen.org/)
 3. MySQL DBMS
 
+After the repository is being cloned, in the root directory there is going to be a file named _**script.sql**_. It's a MySQL script for the database both creation and initial data seed. After the script execution, there the database called _clojure_ will appear.
+
+The next one is the dev-config.edn file, also sitting inside the project's root directory. The only item that needs the configuration is :database-url as a jdbc connection string. 
+
+Since our newly created database is called clojure, the connection string should be something like this:
+"jdbc:mysql://localhost:3306/clojure?user=someusername&password=somepassword"
+
+and the last step is the **lein run** command being run on your command line tool inside the root folder. After that, everything should be up and running. Your console should look something like this:
+![](https://ibb.co/XpLqPZV)
+
