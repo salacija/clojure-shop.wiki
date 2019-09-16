@@ -21,5 +21,5 @@ Since our newly created database is called clojure, the connection string should
 
 and the last step is the **lein run** command being run on your command line tool inside the root folder. After that, everything should be up and running. Your console should look something like this:
 
-![text](https://ibb.co/XpLqPZV)
+![](https://i.ibb.co/TR2sGBr/console.png)
 
