@@ -6,4 +6,9 @@ For the application _user guide_ please visit this [url](https://docs.google.com
 
 # Getting started
 
+To be able to run the application, you essentially need three items up and running:
+
+1. Clojure (obviously)
+2. [Leiningen](https://leiningen.org/)
+3. MySQL DBMS
 
