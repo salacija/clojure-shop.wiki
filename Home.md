@@ -23,3 +23,6 @@ and the last step is the **lein run** command being run on your command line too
 
 ![](https://i.ibb.co/TR2sGBr/console.png)
 
+Open the browser and visit http://localhost:3100
+
+
