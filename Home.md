@@ -20,5 +20,6 @@ Since our newly created database is called clojure, the connection string should
 "jdbc:mysql://localhost:3306/clojure?user=someusername&password=somepassword"
 
 and the last step is the **lein run** command being run on your command line tool inside the root folder. After that, everything should be up and running. Your console should look something like this:
-![](https://ibb.co/XpLqPZV)
+
+![text](https://ibb.co/XpLqPZV)
 
